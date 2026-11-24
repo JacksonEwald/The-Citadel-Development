@@ -1,0 +1,61 @@
+# --- Secrets and credentials: never commit ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*.secret
+secrets/
+credentials*.json
+service-account*.json
+*.tfvars
+!*.tfvars.example
+.npmrc
+.pypirc
+.netrc
+
+# --- Private deployment and infrastructure configuration ---
+deploy/private/
+*.private.*
+*.local.*
+terraform.tfstate*
+.terraform/
+kubeconfig*
+
+# --- Runtime data ---
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+data/
+depot-data/
+dumps/
+backups/
+*.bak
+
+# --- Dependencies and builds ---
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+coverage/
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
