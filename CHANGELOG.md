@@ -9,6 +9,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
+- Architecture overview with diagrams: divisions, components, authority, objective lifecycle, build order (Stage 2: Architecture).
 - Public development repository launched (Stage 1: Foundation).
 - Project overview, aims and security philosophy.
 - Public roadmap.

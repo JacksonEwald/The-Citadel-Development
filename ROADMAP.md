@@ -5,8 +5,8 @@ underlying work is designed, built and reviewed privately.
 
 | Stage | Focus | Public content | Status |
 |---|---|---|---|
-| 1 | **Foundation** | What The Citadel is and what it aims to accomplish | **In progress** |
-| 2 | **Architecture** | Introduce the ecosystem's divisions and how they relate | Planned |
+| 1 | **Foundation** | What The Citadel is and what it aims to accomplish | Done |
+| 2 | **Architecture** | Introduce the ecosystem's divisions and how they relate | **In progress** |
 | 3 | **Security** | Isolation, boundaries and containment | Planned |
 | 4 | **Development** | Individual components as they are built | Planned |
 | 5 | **Demonstrations** | The system working | Planned |
@@ -24,10 +24,11 @@ underlying work is designed, built and reviewed privately.
 - Architecture, requirements and security documentation drafted (private).
 - Repository structure and development practices established.
 - Public development repository launched.
+- Architecture overview published ([`ARCHITECTURE.md`](ARCHITECTURE.md)).
 
 ## Next
 
-- Stage 2: publish the architecture overview.
+- Stage 3: explain isolation, boundaries and containment.
 - Begin building the oversight layer, so monitoring exists before anything executes.
 
 ## Problems The Citadel is trying to solve

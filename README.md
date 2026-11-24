@@ -50,7 +50,9 @@ infrastructure, never by relying on an agent's instructions or good behaviour.
 
 ## Where the project is
 
-**Stage 1 of 6: Foundation.** The Citadel is in planning and design.
+**Stage 2 of 6: Architecture.** The Citadel is in planning and design.
+
+- [`ARCHITECTURE.md`](ARCHITECTURE.md): the divisions, components and how work flows, with diagrams.
 
 - [`ROADMAP.md`](ROADMAP.md): what's done, what's in progress, what's next.
 - [`CHANGELOG.md`](CHANGELOG.md): what has changed, release by release.
